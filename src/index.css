@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #090d16;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: "Chakra Petch", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.touch-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Android camera cutout, punch-hole, curved corner & gesture bar safe-area helpers */
+.safe-screen-pad {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+}
+
+.safe-hud-top {
+  padding-top: max(0.625rem, env(safe-area-inset-top));
+  padding-right: max(0.625rem, env(safe-area-inset-right));
+  padding-left: max(0.625rem, env(safe-area-inset-left));
+}
+
+.safe-modal-pad {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+}
+
+.safe-joystick-pos {
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  left: max(1.1rem, env(safe-area-inset-left));
+}
+
+.safe-actions-pos {
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  right: max(1.1rem, env(safe-area-inset-right));
+}
+
+.safe-bottom-center {
+  bottom: max(0.9rem, env(safe-area-inset-bottom));
+}
+
+.safe-pickup-pos {
+  bottom: calc(4.75rem + env(safe-area-inset-bottom));
+}
+

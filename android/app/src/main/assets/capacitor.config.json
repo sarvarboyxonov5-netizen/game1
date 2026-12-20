@@ -1,0 +1,14 @@
+{
+	"appId": "uz.kiberarena.shooter",
+	"appName": "Kiber-Arena 3D",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#090d16",
+		"captureInput": true,
+		"webContentsDebuggingEnabled": true
+	}
+}

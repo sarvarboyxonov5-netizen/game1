@@ -1,0 +1,6 @@
+{
+  "name": "Kiber-Arena 3D",
+  "description": "Android uchun yuqori 60 FPS bilan optimizatsiyalangan, 5 xil zonali sensorli 3D birinchi shaxs shooter o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
